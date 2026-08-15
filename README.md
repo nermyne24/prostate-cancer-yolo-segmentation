@@ -61,11 +61,9 @@ python interface/app.py
 
 ## 📦 Pretrained Weights
 Due to file size limitations, the trained model weights are available here:
-- 🔗 [Download best.pt — YOLOv8n-seg](your_google_drive_link_here)
-- 🔗 [Download best.pt — YOLO12n-seg](your_google_drive_link_here)
+- 🔗 [[Download best.pt — YOLOv8n-seg](your_google_drive_link_here)](https://drive.google.com/file/d/1tLwOVulls3Jo6hZ_FpOWIRH63qgLRHFc/view?usp=drive_link)
+- [🔗 [Download best.pt — YOLO12n-seg](your_google_drive_link_here)](https://drive.google.com/file/d/18PZ2j_b2t5QfDOOjAlLXm-3QrwRnX6BM/view?usp=drive_link)
 
-## 📄 Report
-The full project report is available here:
-- 🔗 [Download PFA Report (PDF)](your_pdf_link_here)
+
 
 ## 🛠️ Requirements
