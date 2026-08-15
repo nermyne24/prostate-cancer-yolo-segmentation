@@ -1,7 +1,20 @@
----
+# 🔬 YOLO-Based Detection and Segmentation of Prostate Cancer in Histopathological Images
+
+## 📌 Project Overview
+This project presents an AI-assisted system for prostate cancer detection and 
+segmentation in histopathological biopsy images. Two lightweight YOLO segmentation 
+models, YOLOv8n-seg and YOLO12n-seg, were trained and compared using a cleaned 
+subset of the PANDA prostate cancer dataset.
+
+##  Author
+- Boufahja Nermyne
+
+**Supervised by:** Mr. Fattouch Sami  
+**Institution:** INSAT  
+**Year:** 2025–2026
 
 ## 📊 Dataset
-The dataset used is a resized version of the 
+The dataset used is a resized version of the
 **PANDA (Prostate cANcer graDe Assessment)** dataset.
 
 - 🔗 [Kaggle Dataset Link](https://www.kaggle.com/datasets/xhlulu/panda-resized-train-data-512x512)
@@ -9,8 +22,6 @@ The dataset used is a resized version of the
 - Training set: **5,448 images**
 - Validation set: **1,362 images**
 - Class: **cancer (class 0)**
-
----
 
 ## 🤖 Models
 | Model | Type |
@@ -23,10 +34,7 @@ Both models were trained under identical conditions:
 - Epochs: **20**
 - Hardware: **Tesla T4 GPU (Google Colab)**
 
----
-
 ## 📈 Results
-
 | Metric | YOLOv8n-seg | YOLO12n-seg |
 |---|---|---|
 | Mask mAP50 | **0.8120** | 0.7924 |
@@ -35,10 +43,8 @@ Both models were trained under identical conditions:
 | GFLOPs | 11.48 | **9.77** |
 | Model Size (MB) | 6.46 | **5.77** |
 
-✅ **YOLOv8n-seg** achieved the best segmentation performance.
+✅ **YOLOv8n-seg** achieved the best segmentation performance.  
 ⚡ **YOLO12n-seg** is the lighter alternative for deployment.
-
----
 
 ## 🖥️ Gradio Interface
 The system includes an interactive Gradio interface that allows users to:
@@ -53,19 +59,13 @@ pip install ultralytics gradio opencv-python numpy
 python interface/app.py
 ```
 
----
-
 ## 📦 Pretrained Weights
 Due to file size limitations, the trained model weights are available here:
 - 🔗 [Download best.pt — YOLOv8n-seg](your_google_drive_link_here)
 - 🔗 [Download best.pt — YOLO12n-seg](your_google_drive_link_here)
 
----
-
 ## 📄 Report
 The full project report is available here:
 - 🔗 [Download PFA Report (PDF)](your_pdf_link_here)
-
----
 
 ## 🛠️ Requirements
